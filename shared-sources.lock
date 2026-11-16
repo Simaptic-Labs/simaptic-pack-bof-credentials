@@ -1,10 +1,4 @@
 empire_pack_ci: 9139ca9f1604076cb2d4e0bdd9f1e72dfd4531ed
-files:
-  bof/credentials/lapsdump/lapsdump.x64.o: 030831683d8e94daba9e9e0b60c01bd864733adcc28cec8d0ef38df01ef612e3
-  bof/credentials/lapsdump/lapsdump.x86.o: 686d69ce843b07aa5a1c271c89ab06d1323957ded08bebc82f7db981e42c2795
-  bof/credentials/sprayad/sprayad.x64.o: 0dde157058d9165c96ce07163252acb3e5e057c2cbb7452b10ff795c2b114394
-  bof/credentials/sprayad/sprayad.x86.o: 1e0f61c193afd219a92993e8db6933e8994138cbcfdec3492c885943feb8d5e0
-  bof/credentials/static_syscalls_dump/syscallsdump.x64.o: b33dc013e2168ebb37d8ac80dbcd778c6bda2ede4927b47ec95f32c87ad125fd
-  bof/credentials/wdtoggle/wdtoggle.x64.o: b9cc821435dad7a08d100771350f03bde18b9884dc8d1c0e76992ea8f758878f
+files: {}
 roots:
 - bof/credentials
