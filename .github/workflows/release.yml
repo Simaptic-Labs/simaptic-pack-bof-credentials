@@ -11,6 +11,7 @@ jobs:
       empire-ref: v8
       build-bofs: true
       release: true
+      skip-publish: true
     secrets:
       CI_APP_ID: ${{ secrets.CI_APP_ID }}
       CI_APP_PRIVATE_KEY: ${{ secrets.CI_APP_PRIVATE_KEY }}
