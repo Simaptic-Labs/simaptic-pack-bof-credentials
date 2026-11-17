@@ -1,0 +1,10 @@
+NOTICE for src/static_syscalls_dump/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/ajpc500/BOFs
+- Commit: d02ee21c5db16fb9504fa524f504a849afb552e5
+- Path: StaticSyscallsDump
+- Author: Alfie Champion (ajpc500)

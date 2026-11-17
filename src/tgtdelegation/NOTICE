@@ -1,0 +1,10 @@
+NOTICE for src/tgtdelegation/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/connormcgarr/tgtdelegation
+- Commit: 73a7ef77632cb9bd072ddcf2e2fd293fa1663cec
+- Path: (repo root)
+- Author: Connor McGarr

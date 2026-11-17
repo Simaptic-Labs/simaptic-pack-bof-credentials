@@ -1,0 +1,10 @@
+NOTICE for src/bofroast/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/sliverarmory/BofRoast
+- Commit: 6354eeefc052d43ec61d2445f9e3b05ff40437d3
+- Path: BofRoast
+- Author: cube0x0 (packaged by sliverarmory)
