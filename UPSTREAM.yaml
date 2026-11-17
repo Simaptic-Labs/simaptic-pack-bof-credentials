@@ -1,0 +1,47 @@
+# Upstream provenance for vendored sources under src/.
+# Each entry records the upstream repo, the commit the vendored copy matches,
+# the subdirectory in upstream, and files that differ (empty = exact match).
+# See README.md for the generated "Sources and licenses" table.
+
+sources:
+  bofroast:
+    repo: https://github.com/sliverarmory/BofRoast
+    commit: 6354eeefc052d43ec61d2445f9e3b05ff40437d3
+    path: BofRoast
+    license: none
+    author: cube0x0 (packaged by sliverarmory)
+    differs: []
+
+  credman:
+    repo: https://github.com/sliverarmory/CredManBOF
+    commit: 5e608ffa0c623b74bd54e4924504e48a07292693
+    path: ""
+    license: GPL-2.0
+    author: jsecu (packaged by sliverarmory)
+    differs: []
+
+  nanodump:
+    repo: https://github.com/fortra/nanodump
+    commit: 450d5b23aeba5e0f8f6e5fc826a08997b2237be9
+    path: ""
+    license: MIT
+    author: Fortra
+    rename_map:
+      Makefile.upstream: Makefile.mingw
+    differs: []
+
+  static_syscalls_dump:
+    repo: https://github.com/ajpc500/BOFs
+    commit: d02ee21c5db16fb9504fa524f504a849afb552e5
+    path: StaticSyscallsDump
+    license: none
+    author: Alfie Champion (ajpc500)
+    differs: []
+
+  tgtdelegation:
+    repo: https://github.com/connormcgarr/tgtdelegation
+    commit: 73a7ef77632cb9bd072ddcf2e2fd293fa1663cec
+    path: ""
+    license: none
+    author: Connor McGarr
+    differs: []
