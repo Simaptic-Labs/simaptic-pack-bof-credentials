@@ -26,9 +26,14 @@ sources:
     path: ""
     license: MIT
     author: Fortra
+    # Vendored Makefile.upstream is upstream's Makefile.mingw renamed (same
+    # blob SHA, different filename to signal "this is the upstream source
+    # make recipe, not pack-managed"). Listing it in differs keeps the
+    # statement honest: a rename is a difference from upstream.
     rename_map:
       Makefile.upstream: Makefile.mingw
-    differs: []
+    differs:
+      - Makefile.upstream
 
   static_syscalls_dump:
     repo: https://github.com/ajpc500/BOFs
