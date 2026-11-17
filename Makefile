@@ -7,10 +7,9 @@
 #   bofroast             — https://github.com/sliverarmory/BofRoast
 #   credman              — https://github.com/sliverarmory/CredManBOF
 #   static_syscalls_dump — https://github.com/ajpc500/BOFs  (StaticSyscallsDump)
-#   handlekatz           — https://github.com/codewhitesec/HandleKatz  (pre-built)
 #
-# handlekatz.x64.o is a custom SysWhispers2 BOF wrapper (not built from the
-# upstream HandleKatz PIC source).  It is checked into git as-is.
+# handlekatz is held back for now — the vendored copy was not built from
+# upstream source (see BC-SECURITY/empire-pack-bof-credentials#1).
 # static_syscalls_dump is x64-only upstream.
 
 CC_x64 := x86_64-w64-mingw32-gcc
@@ -22,7 +21,7 @@ OUTDIR := pack/module_source
 .PHONY: all clean nanodump tgtdelegation bofroast credman static_syscalls_dump
 
 all: nanodump tgtdelegation bofroast credman static_syscalls_dump
-	@echo "Done. 5 modules built from source (handlekatz is pre-built)."
+	@echo "Done. 5 modules built from source."
 
 nanodump:
 	@echo "Building nanodump"
@@ -66,7 +65,7 @@ clean:
 	rm -f $(OUTDIR)/bof/bofroast/kerberoast.x64.o $(OUTDIR)/bof/bofroast/kerberoast.x86.o
 	rm -f $(OUTDIR)/bof/credman/credman.x64.o $(OUTDIR)/bof/credman/credman.x86.o
 	rm -f $(OUTDIR)/bof/credentials/static_syscalls_dump/syscallsdump.x64.o
-	@echo "Cleaned (handlekatz.x64.o preserved)."
+	@echo "Cleaned."
 
 list:
 	@for d in src/*/; do echo $$(basename $$d); done

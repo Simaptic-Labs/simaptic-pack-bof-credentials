@@ -1,10 +1,5 @@
 # Compiled BOF objects are build artifacts — run `make` to produce them.
-# handlekatz.x64.o is kept checked in (no upstream BOF build exists).
-pack/module_source/bof/nanodump/*.o
-pack/module_source/bof/tgtdelegation/*.o
-pack/module_source/bof/bofroast/*.o
-pack/module_source/bof/credman/*.o
-pack/module_source/bof/credentials/static_syscalls_dump/*.o
+pack/module_source/bof/**/*.o
 
 # Build byproducts
 src/**/*.o

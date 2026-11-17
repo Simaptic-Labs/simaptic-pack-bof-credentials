@@ -9,4 +9,13 @@ option, major for a removed or renamed module or a removed option.
 
 ### Added
 
-- Initial release: the `bof-credentials` modules, split from Empire core.
+- Initial release: 5 `bof-credentials` modules, split from Empire core:
+  `bofroast`, `credman`, `nanodump`, `static_syscalls_dump`, `tgtdelegation`.
+  Each `.o` is rebuilt in CI from the pinned upstream source.
+
+### Notes
+
+- `bof_credentials_handlekatz` is held back for the first release: its
+  vendored copy was not built from upstream source. Tracked in
+  [BC-SECURITY/empire-pack-bof-credentials#1](https://github.com/BC-SECURITY/empire-pack-bof-credentials/issues/1);
+  it will return as a later pack release if a source build works.
