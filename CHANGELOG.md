@@ -7,6 +7,10 @@ option, major for a removed or renamed module or a removed option.
 
 ## [1.0.1]
 
+### Changed
+
+- Depends on the `csharp-core` pack (`>=1.1.0`), which ships the RunCOFF loader the .NET agent runs BOF tasks through.
+
 ### Fixed
 
 - `nanodump` is now marked `opsec_safe: false`, since it writes a minidump to disk.
