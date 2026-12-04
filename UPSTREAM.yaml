@@ -50,3 +50,19 @@ sources:
     license: none
     author: Connor McGarr
     differs: []
+
+  entra_prt:
+    repo: https://github.com/wotwot563/aad_prt_bof
+    commit: 822c495e8f9bab6222aa9b80378833c7e53e10a0
+    path: ""
+    license: MIT
+    author: wotwot563
+    differs: []
+
+  adsyncdump:
+    repo: https://github.com/Paradoxis/ADSyncDump-BOF
+    commit: 13dd5c90e16e25793c40510ebd00fe5b8090dc88
+    path: ""
+    license: MIT
+    author: Luke Paris (Paradoxis)
+    differs: []
