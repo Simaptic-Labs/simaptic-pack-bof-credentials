@@ -5,6 +5,14 @@ All notable changes to `empire-pack-bof-credentials` are documented here, in the
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.1.0]
+
+### Added
+
+- New module `entra_prt`: extracts the Entra ID Primary Refresh Token (PRT) via the MicrosoftAccountTokenProvider COM object (BOF port of [aad_prt_bof](https://github.com/wotwot563/aad_prt_bof)).
+- New module `adsyncdump`: extracts MSOL_ sync account credentials from a Microsoft Entra Connect server's local ADSync database (BOF port of [ADSyncDump-BOF](https://github.com/Paradoxis/ADSyncDump-BOF)).
+- Vendored upstream source and Makefile targets for both new modules so CI builds the `.o` files automatically.
+
 ## [1.0.1]
 
 ### Changed
