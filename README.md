@@ -1,4 +1,4 @@
-# empire-pack-bof-credentials
+# simaptic-pack-bof-credentials
 
 BOF credential modules (community)
 

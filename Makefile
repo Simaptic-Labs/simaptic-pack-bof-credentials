@@ -11,7 +11,7 @@
 #   adsyncdump           — https://github.com/Paradoxis/ADSyncDump-BOF
 #
 # handlekatz is held back for now — the vendored copy was not built from
-# upstream source (see BC-SECURITY/empire-pack-bof-credentials#1).
+# upstream source (see Simaptic-Labs/simaptic-pack-bof-credentials#1).
 # static_syscalls_dump and adsyncdump are x64-only upstream.
 
 CC_x64 := x86_64-w64-mingw32-gcc

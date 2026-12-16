@@ -11,4 +11,4 @@ BOF credential modules (community)
 - `bof_credentials_tgtdelegation`
 
 `bof_credentials_handlekatz` is held back; see
-[BC-SECURITY/empire-pack-bof-credentials#1](https://github.com/BC-SECURITY/empire-pack-bof-credentials/issues/1).
+[Simaptic-Labs/simaptic-pack-bof-credentials#1](https://github.com/Simaptic-Labs/simaptic-pack-bof-credentials/issues/1).

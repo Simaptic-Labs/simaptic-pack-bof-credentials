@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `empire-pack-bof-credentials` are documented here, in the
+All notable changes to `simaptic-pack-bof-credentials` are documented here, in the
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format. Versions follow
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
@@ -35,5 +35,5 @@ option, major for a removed or renamed module or a removed option.
 
 - `bof_credentials_handlekatz` is held back for the first release: its
   vendored copy was not built from upstream source. Tracked in
-  [BC-SECURITY/empire-pack-bof-credentials#1](https://github.com/BC-SECURITY/empire-pack-bof-credentials/issues/1);
+  [Simaptic-Labs/simaptic-pack-bof-credentials#1](https://github.com/Simaptic-Labs/simaptic-pack-bof-credentials/issues/1);
   it will return as a later pack release if a source build works.
