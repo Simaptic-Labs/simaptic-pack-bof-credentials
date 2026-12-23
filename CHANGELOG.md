@@ -5,6 +5,12 @@ All notable changes to `simaptic-pack-bof-credentials` are documented here, in t
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.1.2] - 2026-12-23
+
+### Fixed
+
+- Rename `agent_language` keyword argument to `beacon_language` in `format_bof_output()` calls to match Simaptic CE's renamed parameter
+
 ## [1.1.1]
 
 ### Fixed
